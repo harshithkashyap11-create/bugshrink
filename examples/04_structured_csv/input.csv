@@ -1,0 +1,5 @@
+id,note,comment
+1,"ok,record","escaped ""quote"""
+2,"trigger,quoted","multiline
+comment"
+3,,ordinary

@@ -1,0 +1,4 @@
+{
+  "outer": {"noise": [1, 2, 3], "trigger": true},
+  "meta": "extra"
+}

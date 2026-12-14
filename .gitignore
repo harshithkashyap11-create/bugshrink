@@ -1,0 +1,6 @@
+/bin/
+/build/
+/output/
+/benchmarks/results/
+/bugshrink-reduced.*
+/bugshrink-benchmark.csv
